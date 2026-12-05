@@ -1,6 +1,6 @@
-# SupportIQ
+# SupportAnalytics
 
-SupportIQ is a local-first AI analytics system for the provided 500-row customer support ticket dataset.
+SupportAnalytics is a local-first AI analytics system for the provided 500-row customer support ticket dataset.
 
 ## Features
 
@@ -98,6 +98,8 @@ Invoke-RestMethod -Uri http://127.0.0.1:8000/anomalies
 ```powershell
 pytest -q
 ```
+##Screenshots
+
 
 ## Known limitations
 
