@@ -98,7 +98,10 @@ Invoke-RestMethod -Uri http://127.0.0.1:8000/anomalies
 ```powershell
 pytest -q
 ```
-##Screenshots
+## Screenshots
+![Alt text description](homepage.png)
+![Alt text description](HomepageResult.png)
+![Alt text description](Anomalies.png)
 
 
 ## Known limitations
